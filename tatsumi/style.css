@@ -30,13 +30,12 @@
 }
 .finish-example a {
   display: block;
-  background: var(--gray);
 }
 .finish-example img {
   display: block;
   width: 100%;
   height: 210px;
-  object-fit: contain;
+  object-fit: cover;
 }
 .finish-example h4 {
   margin: 24px 0 16px;
