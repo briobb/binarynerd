@@ -12,9 +12,9 @@ HTML/CSS/JavaScript の1ページサイト。依存ライブラリ・ビルド�
 - 配色・レイアウト：style.css
 - メニュー・FAQ属性・入力確認：main.js
 - 未確定情報・差し替え画像：site-config.js
-- 写真は assets/ に置き、site-config.js のパスを指定。例：assets/hero.webp、plating-preparation.webp、deburring.webp、buff-polishing.webp、access-step-01.webp ～ 03.webp。
+- 写真は assets/ に置き、site-config.js のパスを指定。例：assets/hero.webp、plating-preparation.webp、deburring.webp、buff-polishing.webp、map1.PNG ～ map6.PNG。
 - 仮素材はCSSによる金属の抽象表現です。実際の設備・製品の写真ではありません。
-- 道案内の説明は assets.access[].description に設定。3枚と説明が確定したら index.html の「準備中」文も更新してください。
+- 道案内の説明は assets.access[].description に設定。写真と説明を更新したら index.html の「準備中」文も更新してください。
 
 ## 未確定・公開前の確認事項
 
@@ -22,7 +22,8 @@ HTML/CSS/JavaScript の1ページサイト。依存ライブラリ・ビルド�
 - 創業・設立年、営業時間、休業日（掲載する場合）
 - 本番ドメイン・サーバー環境
 - メール送信先と送信サービス
-- 実際の作業・加工写真、道案内写真3枚と説明文
+- 実際の作業・加工写真
+- 道案内写真の説明文（写真の矢印に基づいて掲載済み。map1からmap6の順に掲載）
 - Googleマップの正確な目的地
 - 正式な個人情報保護方針
 

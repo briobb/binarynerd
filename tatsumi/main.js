@@ -36,8 +36,18 @@ if (config) {
   ['platingPrep', 'deburring', 'buff'].forEach((key, i) => replaceImage(document.querySelector(`.material-${i}`), config.assets[key], ['メッキ下地処理','バリ取り','バフ研磨'][i]));
   config.assets.access.forEach((step, i) => {
     const article = document.querySelectorAll('.steps article')[i];
-    replaceImage(article.querySelector('.photo-placeholder'), step.image, ['ナビの到着地点','路地への進入','工場入口'][i]);
+    if (!article) return;
+    const link = article.querySelector('.access-photo');
+    const image = link.querySelector('img');
+    if (step.image) {
+      link.href = step.image;
+      image.src = step.image;
+    }
+    if (step.title) article.querySelector('h3').textContent = step.title;
     if (step.description) article.lastElementChild.textContent = step.description;
+    const title = article.querySelector('h3').textContent;
+    image.alt = `道順${i + 1}：${title}。${article.lastElementChild.textContent}`;
+    link.setAttribute('aria-label', `道順${i + 1}：${title}の写真を拡大（新しいタブ）`);
   });
 }
 const business = {
