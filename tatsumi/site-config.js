@@ -17,8 +17,8 @@ window.SITE_CONFIG = {
     deburring: null,
     buff: null,
     access: [
-      {"image": "assets/map1.PNG", "title": "交差点を右へ", "description": "写真の横断歩道のある交差点を、赤い矢印に沿って右へ曲がります。"},
       {"image": "assets/map2.PNG", "title": "次の曲がり角を左へ", "description": "写真の赤い矢印に沿って、左へ曲がります。"},
+      {"image": "assets/map1.PNG", "title": "交差点を右へ", "description": "写真の横断歩道のある交差点を、赤い矢印に沿って右へ曲がります。"},
       {"image": "assets/map3.PNG", "title": "駐車場を目印に", "description": "「藤村 貸ガレージ」の看板がある駐車場が目印です。続いて、次の写真の路地をご確認ください。"},
       {"image": "assets/map4.PNG", "title": "フェンス沿いに直進", "description": "フェンスを左手に、写真の赤い矢印に沿って路地をまっすぐ進みます。"},
       {"image": "assets/map5.PNG", "title": "細い路地を奥へ", "description": "左手のフェンスと右手のガレージの間を、赤い矢印に沿って奥へ進みます。"},
