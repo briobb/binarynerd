@@ -37,6 +37,9 @@
   height: 210px;
   object-fit: cover;
 }
+.finish-example img[src="assets/produst3.JPG"] {
+  object-position: center 35%;
+}
 .finish-example h4 {
   margin: 24px 0 16px;
   color: var(--navy);
