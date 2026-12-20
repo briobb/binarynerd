@@ -35,24 +35,32 @@
 .finish-example img {
   display: block;
   width: 100%;
-  height: auto;
-  aspect-ratio: 3 / 4;
+  height: 210px;
   object-fit: contain;
 }
 .finish-example h4 {
-  margin: 18px 0 8px;
+  margin: 24px 0 16px;
   color: var(--navy);
-  font-size: 20px;
+  font-size: 25px;
+  line-height: 1.7;
 }
 .finish-example p {
   color: #505861;
-  font-size: 16px;
+  font-size: 15px;
 }
 @media (max-width: 800px) {
   .finish-gallery {
     grid-template-columns: 1fr;
   }
   .finish-example img {
-    aspect-ratio: auto;
+    height: auto;
+    aspect-ratio: 1.8;
+  }
+  .finish-example h4 {
+    margin-top: 18px;
+    font-size: 23px;
+  }
+  .finish-example p {
+    font-size: 16px;
   }
 }
