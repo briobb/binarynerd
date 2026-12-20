@@ -15,3 +15,44 @@
   aspect-ratio: 4 / 3;
   object-fit: contain;
 }
+
+.finish-examples {
+  margin-top: 48px;
+}
+.finish-gallery {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 30px;
+}
+.finish-example {
+  margin: 0;
+  min-width: 0;
+}
+.finish-example a {
+  display: block;
+  background: var(--gray);
+}
+.finish-example img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 3 / 4;
+  object-fit: contain;
+}
+.finish-example h4 {
+  margin: 18px 0 8px;
+  color: var(--navy);
+  font-size: 20px;
+}
+.finish-example p {
+  color: #505861;
+  font-size: 16px;
+}
+@media (max-width: 800px) {
+  .finish-gallery {
+    grid-template-columns: 1fr;
+  }
+  .finish-example img {
+    aspect-ratio: auto;
+  }
+}
